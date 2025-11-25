@@ -1,0 +1,13 @@
+{
+  "name": "headless-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "playwright": "^1.42.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
